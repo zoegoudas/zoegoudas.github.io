@@ -333,6 +333,9 @@
     .vine .pop { opacity: 0; transform: rotate(-18deg) scale(.15, .04); transform-origin: 0 0; transition: transform 1.1s cubic-bezier(.22, .61, .36, 1), opacity .5s ease-out; }
     .vine .pop.on { opacity: 1; transform: none; }
     .vine.auto .stem { transition: none; }
+    /* faster leaf, flower and shoot pop-in during the on-load intro only; scrolling keeps the slower timings above */
+    .vine.auto .pop { transition-duration: .6s, .3s; }
+    .vine.auto .shoot { transition-duration: .8s; }
     .vine.still .stem, .vine.still .pop, .vine.still .shoot { transition: none; }
     .vine .pop.on.wiggle { animation: vine-wiggle .7s ease-in-out; }
     @keyframes vine-wiggle { 0%, 100% { transform: scale(1) rotate(0); } 20% { transform: scale(1.08) rotate(-14deg); } 45% { transform: scale(1.08) rotate(11deg); } 70% { transform: scale(1.04) rotate(-6deg); } }
@@ -1133,7 +1136,7 @@
   }
 
   /* on load the vine grows by itself through the first screen, then keeps growing as you scroll */
-  var AUTO_MS = 2600, autoT0 = null, autoTo = 0, autoDone = false, autoStarted = false;
+  var AUTO_MS = 1300, autoT0 = null, autoTo = 0, autoDone = false, autoStarted = false;
   function autoY() {
     if (autoDone) return Infinity;
     if (autoT0 === null) return 0;
