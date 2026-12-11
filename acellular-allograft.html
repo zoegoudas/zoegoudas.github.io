@@ -209,6 +209,11 @@
   .kicker { font-family: "Fraunces", serif; color: var(--muted); font-size: 18px; margin: 0 0 10px; }
   .phead h1 { font-family: "Fraunces", serif; font-weight: 400; font-size: clamp(34px, 5vw, 54px); line-height: 1.08; letter-spacing: -0.01em; margin: 0 0 14px; text-wrap: balance; }
   .phead .lede { font-size: 20px; color: var(--muted); margin: 6px 0 0; max-width: 62ch; }
+  .psum { display: grid; gap: 6px; max-width: 72ch; margin: 20px 0 0; font-size: 17px; line-height: 1.5; }
+  .psum div { display: grid; grid-template-columns: 5.4em minmax(0, 1fr); column-gap: 10px; }
+  .psum dt { font-weight: 600; color: var(--ink); }
+  .psum dd { margin: 0; color: var(--muted); }
+  @media (max-width: 640px) { .psum div { display: block; } .psum dt, .psum dd { display: inline; } .psum dt { margin-right: 6px; } }
   .ptitle { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 14px; }
   .ptitle h1 { margin: 0; }
   .pdate { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; flex: none; padding-bottom: 6px; font-size: 16px; color: var(--muted); white-space: nowrap; }
@@ -320,6 +325,11 @@
 </div>
 <div class="pdate"><span>Jan – Apr 2026</span></div>
 </div>
+<dl class="psum">
+<div><dt>Problem:</dt><dd>In a simulated industry case, a company wants to change how it processes a backordered dermal allograft to raise production, and has to show the change doesn’t compromise the graft.</dd></div>
+<div><dt>Role:</dt><dd>With my team, I designed the validation protocol: mechanical, biochemical, decellularization, and cell repopulation studies comparing 10 standard grafts with 10 modified ones.</dd></div>
+<div><dt>Result:</dt><dd>A four-study validation plan with acceptable, ambiguous, and unacceptable outcomes defined for each assay.</dd></div>
+</dl>
 </div>
 <div class="pgrid">
 <article class="pbody">
@@ -458,8 +468,8 @@
 <p>Collagen and elastin are pulled out of the same specimen one after the other, so both numbers describe the same piece of tissue. The specimen is first digested in Pepsin-Solubilized Collagen Buffer (0.1 mg/mL pepsin in 0.5 M acetic acid) at 4°C for 24 hours with continuous stirring, then spun at 10,000 × g for 10 minutes at 4°C. The supernatant holds the collagen and is used for both the BCA total protein assay and the Abcam Human Collagen Type I ELISA. Elastin stays behind in the pellet, which is boiled in 0.25 M oxalic acid at 100°C for 1 hour; the boil is repeated three times and the pooled supernatants are neutralized to a pH of 7.0–7.4 for the Abcam Human Elastin SimpleStep ELISA. Each plate runs its own 8-point recombinant standard curve and is read at 450 nm, with a 600 nm reference for the elastin assay. Concentrations are read off those curves and normalized to total protein (ng per µg total protein), with CV under 15% between replicates.</p>
 <div class="pair">
 <figure class="pairfig">
-<a href="images/allograft-elisa-sandwich.png" rel="noopener" target="_blank"><img alt="Five-step sandwich ELISA diagram: a well coated with capture antibody and blocking buffer, the antigen bound by that antibody, a biotin-labelled detection antibody on top, streptavidin-HRPO bound to the biotin, and TMB substrate converted into a coloured product" loading="lazy" src="images/allograft-elisa-sandwich.png"/></a>
-<figcaption>Sandwich ELISA, the format of the collagen kit. Antibody coating the well catches collagen out of the sample, a second antibody binds on top of it, and an enzyme carried by that antibody turns the substrate colour. Leinco Technologies.</figcaption>
+<a href="images/allograft-elisa-sandwich.png" rel="noopener" target="_blank"><img alt="Five-step sandwich ELISA diagram: a well coated with capture antibody and blocking buffer, the antigen bound by that antibody, a biotin-labelled detection antibody on top, streptavidin-HRPO bound to the biotin, and TMB substrate converted into a colored product" loading="lazy" src="images/allograft-elisa-sandwich.png"/></a>
+<figcaption>Sandwich ELISA, the format of the collagen kit. Antibody coating the well catches collagen out of the sample, a second antibody binds on top of it, and an enzyme carried by that antibody turns the substrate color. Leinco Technologies.</figcaption>
 </figure>
 <figure class="pairfig">
 <a href="images/allograft-elisa-simplestep.png" rel="noopener" target="_blank"><img alt="Three-step SimpleStep ELISA diagram: sample and antibody cocktail added together, a wash and TMB substrate, then stop solution and reading, across 90 minutes" loading="lazy" src="images/allograft-elisa-simplestep.png"/></a>
